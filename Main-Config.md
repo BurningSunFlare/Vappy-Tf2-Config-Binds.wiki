@@ -16,10 +16,11 @@ Toggle Wireframe
 ![Y_Button](https://cdn.discordapp.com/attachments/1170906413992771614/1171012460954800238/XboxSeriesX_Y.png?ex=655b2157&is=6548ac57&hm=7d3794c76e65f32bf8b8ef0debc4f390acf31eaf092b9f596f8818b5746a2bef&)
 Toggle Show Position
 
-![Dpad_Up](https://cdn.discordapp.com/attachments/1170906413992771614/1170993445796589598/XboxSeriesX_Dpad_Up.png?ex=655b0fa1&is=65489aa1&hm=b43cef64c4bde9032eac35a5ba960d2d2cc4214a4d548ef572e3d8b84bd67f0d&)
-Teleport to crosshair
 >[!NOTE]
 > This usually targets the HOST!
+![Dpad_Up](https://cdn.discordapp.com/attachments/1170906413992771614/1170993445796589598/XboxSeriesX_Dpad_Up.png?ex=655b0fa1&is=65489aa1&hm=b43cef64c4bde9032eac35a5ba960d2d2cc4214a4d548ef572e3d8b84bd67f0d&)
+Teleport to crosshair
+
 
 ![Dpad_Down](https://cdn.discordapp.com/attachments/1170906413992771614/1170993446727725157/XboxSeriesX_Dpad_Down.png?ex=655b0fa1&is=65489aa1&hm=4615c1dced816cb5e6902067299c7e5065e9dbaafeed3866afafb9a011727146&) Buddha
 
