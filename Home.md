@@ -4,6 +4,6 @@ $${\color{aquamarine}Welcome} \space {\color{#FFFF}To } \space {\color{lightblue
 
 ### [Learn About the Menu](https://www.omfgdogs.com/#)
 
-### [Configs](https://www.youtube.com/watch?v=mh3L091Y7QQ&pp=ygUHMjIwNDM1NQ%3D%3D)
+### [Configs](https://github.com/BurningSunFlare/Vappy-Tf2-Config-Binds/wiki/Configs)
 
 ### [Download](https://youareanidiot.cc)
