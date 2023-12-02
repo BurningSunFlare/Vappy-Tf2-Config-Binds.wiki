@@ -18,7 +18,7 @@ Toggle Show Position
 
 >[!NOTE]
 >This usually targets the HOST!
->![Dpad_Up](https://cdn.discordapp.com/attachments/1170906413992771614/1170993445796589598/XboxSeriesX_Dpad_Up.png?ex=655b0fa1&is=65489aa1&hm=b43cef64c4bde9032eac35a5ba960d2d2cc4214a4d548ef572e3d8b84bd67f0d&)
+>  ![Dpad_Up](https://cdn.discordapp.com/attachments/1170906413992771614/1170993445796589598/XboxSeriesX_Dpad_Up.png?ex=655b0fa1&is=65489aa1&hm=b43cef64c4bde9032eac35a5ba960d2d2cc4214a4d548ef572e3d8b84bd67f0d&)
 Teleport to crosshair
 
 
