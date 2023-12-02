@@ -4,4 +4,4 @@ $${\color{aquamarine}Welcome} \space {\color{#FFFF}To } \space {\color{lightblue
 
 ### [Learn About the Menu](https://www.omfgdogs.com/#)
 
-### [Configs](https://www.omfgdogs.com/#)
+### [Configs](https://www.youtube.com/watch?v=mh3L091Y7QQ&pp=ygUHMjIwNDM1NQ%3D%3D)
